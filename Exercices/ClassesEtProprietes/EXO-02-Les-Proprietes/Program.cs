@@ -41,3 +41,17 @@ Console.WriteLine("EXO 02 - Les propriétés et les accolades");
 
 // ↓↓↓ écris ton code en dessous ↓↓↓
 
+Personne personne1 = new Personne
+{
+    Prenom = "Léa",
+    Age = 25
+};
+
+Personne personne2 = new()
+{
+    Prenom = "Tom",
+    Age = 30
+};
+
+Console.WriteLine($"{personne1.Prenom} a {personne1.Age} ans");
+Console.WriteLine($"{personne2.Prenom} a {personne2.Age} ans");

@@ -42,3 +42,10 @@ Console.WriteLine("EXO 01 - Créer une classe et construire des objets");
 
 // ↓↓↓ écris ton code en dessous ↓↓↓
 
+Chat chat1 = new Chat();
+Chat chat2 = new();
+
+chat1.Miauler();
+chat2.Miauler();
+
+// La classe crée la définition et le comportement du futur objet, l'objet est la création permise par la classe définie au préalable 
