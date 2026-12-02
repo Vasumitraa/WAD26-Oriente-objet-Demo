@@ -7,6 +7,6 @@ internal class Personne
 
     public void SePresenter()
     {
-        Console.WriteLine();
+        Console.WriteLine($"Bonjour, je m'appelle {}");
     }
 }
