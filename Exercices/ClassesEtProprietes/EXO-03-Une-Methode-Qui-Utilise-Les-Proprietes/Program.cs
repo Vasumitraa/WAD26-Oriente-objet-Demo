@@ -35,6 +35,7 @@
 
 // pour que Program.cs voie les classes du projet
 using Classe03;
+using System.Net.Cache;
 
 Console.WriteLine("EXO 03 - Une méthode qui utilise les propriétés");
 
@@ -43,4 +44,15 @@ Console.WriteLine("EXO 03 - Une méthode qui utilise les propriétés");
 
 // ↓↓↓ écris ton code en dessous ↓↓↓
 
+Personne personne1 = new Personne
+{
+    Prenom = "Léa",
+    Age = 25
+};
+
+Personne personne2 = new()
+{
+    Prenom = "Tom",
+    Age = 30
+};
 

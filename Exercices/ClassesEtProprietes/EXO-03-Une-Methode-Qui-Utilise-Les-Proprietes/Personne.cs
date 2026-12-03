@@ -2,11 +2,11 @@
 
 internal class Personne
 {
-    string Prenom { get; set; }
-    int Age { get; set; }
+    public string Prenom { get; set; }
+    public int Age { get; set; }
 
     public void SePresenter()
     {
-        Console.WriteLine($"Bonjour, je m'appelle {}");
+        Console.WriteLine($"Bonjour, je m'appelle {Prenom} et j'ai {Age} ans");
     }
 }
