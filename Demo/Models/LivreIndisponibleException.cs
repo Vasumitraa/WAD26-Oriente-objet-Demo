@@ -6,7 +6,7 @@ internal class LivreIndisponibleException : BibliothequeException
 
     public DateTime? RetourPrevue { get; }
 
-    public LivreIndisponibleException(string isbn, DateTime? retourPrevue = null)
+    public LivreIndisponibleException(string isbn, DateTime? retourPrevue = null) // constructeur
         : base(Message(isbn, retourPrevue))
     {
         Isbn = isbn;

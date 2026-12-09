@@ -100,13 +100,23 @@ catch(LivreIndisponibleException ex)
 {
     Console.WriteLine(ex.Isbn);
 }
-catch (BibliothequeException ex)
+catch(BibliothequeException ex)
 {
     Console.WriteLine("Manage exception");
     Console.WriteLine(ex.Message);
 } 
-catch (Exception ex)
+catch(Exception ex)
 {
     Console.WriteLine("Unmanage exception");
     Console.WriteLine(ex.Message);
 }
+
+try
+{
+    throw new LimiteEmpruntAtteintException(2204, 5, 6);
+}
+catch(LimiteEmpruntAtteintException ex)
+{
+    Console.WriteLine(ex.MemberId);
+}
+catch(BibliothequeException ex)
